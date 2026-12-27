@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Как ощутить сигналы тела"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Остановите фоновый анализ"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginBottom="2dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Спросите себя не «почему я так думаю?», а «что сейчас происходит физически?»."
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Пройдитесь по опорным зонам"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginBottom="2dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Проверьте по очереди челюсти, шею и плечи, грудную клетку, горло, живот / солнечное сплетение, ладони и стопы."
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Подберите физический словарь"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginBottom="2dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Вместо ярлыка отметьте параметр: давление, тяжесть, жар, холод, покалывание, «ком», вибрация, сжатие или, наоборот, растекающееся тепло и лёгкость."
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Зафиксируйте импульс движения"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginBottom="2dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Тело часто подсказывает эмоцию через микродействие: сжать кулаки, отшатнуться, опустить взгляд, сутулиться или выпрямиться."
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. Дайте точке немного пространства"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginBottom="2dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Подышите ровно (например, «квадрат» по 4 счёта) и посмотрите, меняется ли интенсивность или граница ощущения."
+            android:textSize="14sp"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Если внутри «пусто» или непонятно"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Начните с контраста"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Контрастный душ, прохладная вода на лицо, кубик льда в ладони или упражнение «5-4-3-2-1» помогают быстрее вернуть чувствительность к сигналам тела."
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Опирайтесь на внешние маркеры"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Иногда проще заметить эмоцию по темпу речи, сжатым пальцам, трению ног друг о друга или по тому, что вы задерживаете вдох."
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Не ждите киношных ощущений"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="У многих эмоции ощущаются тускло или как фоновое мышечное напряжение — это нормальная отправная точка, а не «поломка»."
+            android:textSize="14sp"/>
+
+    </LinearLayout>
+</ScrollView>

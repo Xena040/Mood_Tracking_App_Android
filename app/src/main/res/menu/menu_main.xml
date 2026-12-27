@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_survey"
+        android:title="Сделать запись"
+        android:checkable="false" />
+    <item
+        android:id="@+id/nav_tracker"
+        android:title="Отследить состояние"
+        android:checkable="false" />
+    <item
+        android:id="@+id/nav_hints"
+        android:title="Посмотреть все эмоции"
+        android:checkable="false" />
+    <item
+        android:id="@+id/nav_body"
+        android:title="Почувствовать эмоцию" />
+    <item
+        android:id="@+id/nav_settings"
+        android:title="Настроить приложение"
+        android:checkable="false" />
+</menu>
